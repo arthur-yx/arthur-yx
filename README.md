@@ -5,68 +5,12 @@
 </div>
 
 ## about me:
-```ts
-interface profileSchema {
-   name?: string
-   role?: string
-   description?: string
-   stack?: string[]
-}
-const me: profileSchema = {
-   name: 'arthur.',
-   role: 'Backend Developer.',
-   description: 'minimalist individual.',
-   stack: [ 'JavaScript', 'TypeScript', 'MongoDB' ]
-}
-```
-<!-- <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/arthur-yx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="arthur-yx" height="30" width="40" /></a>
-</p> -->
+<!-- <p>Student and backend developer, going deep on JavaScript and MongoDB. I like understanding how things work behind the scenes, and I learn best by building. Always shipping, always leveling up.</p> -->
+<p>Student and backend developer. JavaScript, MongoDB. I build to understand.</p>
 
----
+## my stack:
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=black)
 
-<h3 align="left">Languages:</h3>
-<p align="left">
-  <a href="https://mongodb.com" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=mongodb" alt="mongodb" width="40" height="40"/>
-  </a>
-  <a href="https://typescriptlang.org" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=ts" alt="typescript" width="40" height="40"/>
-  </a>
-</p>
-
----
-
-<table>
-  <!-- <tr>
-    <th width="42%">Top Language</th>
-    <th width="58%">Statistik</th>
-  </tr> -->
-  <tr>
-    <td align="center">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api/top-langs?username=arthur-yx&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
-    </td>
-    <td align="center">
-      <img width="100%" src="https://github-stats-extended.vercel.app/api?username=arthur-yx&show_icons=true&locale=en&theme=tokyonight" alt="GitHub Stats" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=arthur-yx&theme=tokyonight&" alt="arthur-yx" />
-    </td>
-  </tr>
-</table>
-
-
-<!-- <p>
-  <img align="left" src="https://github-stats-extended.vercel.app/api/top-langs?username=arthur-yx&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="arthur-yx" />
-</p>
-
-<p>&nbsp;
-  <img align="center" src="https://github-stats-extended.vercel.app/api?username=arthur-yx&show_icons=true&locale=en&theme=tokyonight" alt="arthur-yx" />
-</p>
-
-<p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arthur-yx&theme=tokyonight&" alt="arthur-yx" />
-</p> -->
+## contact me:
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=black)](mailto:lvc.arthur@gmail.com)
