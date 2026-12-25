@@ -6,7 +6,7 @@
 
 ## about me:
 <!-- <p>Student and backend developer, going deep on JavaScript and MongoDB. I like understanding how things work behind the scenes, and I learn best by building. Always shipping, always leveling up.</p> -->
-<p>Student and backend developer. JavaScript, MongoDB. I build to understand.</p>
+<p>Student and backend developer. JavaScript, MongoDB. Someday, someone will use something you created, without ever knowing how much effort you put into making it.</p>
 
 ## my stack:
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
